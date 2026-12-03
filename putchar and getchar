@@ -1,11 +1,11 @@
-#inc⌄
-lude <stdio.h>
+#include <stdio.h>
 
 int main() {
 char ch;
 printf("enter a character");
 ch=getchar();
-printf("\ncharacter is :%c",ch);
+printf("\ncharacter is :")
+putchar(ch);
 
     return 0;
 }
